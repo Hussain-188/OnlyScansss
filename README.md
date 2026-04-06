@@ -113,3 +113,7 @@ npm run dev
 
 ## Contribution
 Improved documentation for better understanding 🚀
+
+## Contributing 🤝
+
+Contributions are welcome! Feel free to fork this repository and submit a pull request.
