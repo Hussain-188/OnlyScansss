@@ -110,3 +110,6 @@ npm install
 
 # start development server
 npm run dev
+
+## Contribution
+Improved documentation for better understanding 🚀
